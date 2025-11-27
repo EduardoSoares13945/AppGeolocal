@@ -1,0 +1,13 @@
+# Variáveis de Ambiente - Não versionar este arquivo
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
